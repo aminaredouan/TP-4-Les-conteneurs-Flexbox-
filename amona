@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TP Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="box box1">
+        <img src="logooo.jpeg" alt="image 1" >
+        <h2> Intelligence Artificielle </h2> 
+        <p>L’intelligence artificielle permet aux machines de simuler le comportement humain et de résoudre des problèmes complexes</p>
+        <button> voir plus </button>
+    </div>
+
+    <div class="box box2">
+        <img src="image1.jpg" alt="image 2">
+        <h2>Machine Learning</h2>
+        <p>machine learning est une technique qui permet aux ordinateurs d’apprendre automatiquement à partir des données</p>
+        <button> voir plus </button>
+    </div>
+
+    <div class="box box3">
+        <img src="chatbots.jpg" alt="Image 3">
+        <h2>Chatbots intelligents</h2>
+        <p>Les chatbots utilisent IA pour communiquer avec les utilisateurs et répondre à leurs questions</p>
+        <button> voir plus </button>
+    </div>
+
+    <div class="box box4">
+        <img src="deep.jpg" alt="Image 4">
+        <h2>Deep Learning</h2>
+        <p>Le deep learning est une branche de intelligence artificielle qui utilise des réseaux de neurones pour analyser des données complexes</p>
+        <button> voir plus </button>
+    </div>
+</div>
+</body>
+</html>  
+
+
+
+body {
+    font-family: Arial;
+    background-color:white;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+.box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.box:hover {
+    transform: scale(1.05);
+}
+.box img {
+    max-width: 100%;
+    height: 200px;
+    border-radius: 5px;
+}
+.box1 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+}
+.box2 {
+    grid-column: 2 / 4;
+    grid-row: 1/ 2;
+}
+.box3 {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+}
+.box4 {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+.box5 {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+}
+.box6 {
+    grid-column: 1 / 4;
+    grid-row: 3 / 4;
+}
